@@ -1,0 +1,280 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'inconsolata', monospace;
+}
+html, body{
+    height: 100%;
+}
+@font-face {
+    font-family: 'inconsolata';
+    src: url('../fonte/Inconsolata-VariableFont_wdth\,wght.ttf');
+}
+.container{
+    width: 100%;
+    max-width: 1024px;
+    margin: 0 auto;
+}
+.clear{
+    clear: both;
+}
+/**********/
+header{
+    background-color: #1208cc;
+    padding: 10px 2% 30px 2%;
+}
+.logo-1{
+    float: left;
+    width:250px;
+    height: 120px;
+    background-image: url('../imagens/logo-.png');
+     background-size: 100% auto;
+    background-repeat: no-repeat;
+    background-position: center;
+   
+}
+.logo-2{
+    float: right;
+    width:250px;
+    height: 120px;
+    background-image: url('../imagens/logo-2.png');
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+section.cover-form{
+    width: 100%;
+    /*padding: 0 2%;*/
+}
+.bg{
+    height: 800px;
+    background-position: center;
+    background-size: cover;
+    background-image: url('../imagens/banner2.png');
+}
+.form-container{
+    float: right;
+    margin-right: 40px;
+    width: 350px;
+    height: 105%;
+    position: relative;
+    top: -2.5%;
+    box-shadow: 1px 1px 2px 1px rgba(0,0,0,0.2);
+    background-color: rgba(255, 255, 255, 0.8);
+}
+.form-container h2{
+    font-weight: normal;
+    text-align: center;
+    font-size: 18px;
+    color: #757272;
+    padding: 25px 15px;
+    background-color: rgb(234, 236, 239,);
+
+}
+.form-container form{
+    margin-top: 8px;
+    padding: 15px;
+}
+.form-wrapper:not(:first-child){
+    margin-top: 40px;
+}
+.form-wrapper :last-child{
+    margin-top: 20px;
+}
+
+.form-container p{
+    font-size: 13px;
+    color: #757272;
+}
+.form-container form input[type="text"]{
+    width: 100%;
+    border: 1px solid #ccc;
+    height: 45px;
+    line-height: 45px;
+    padding-left: 10px;
+}
+.form-container form input[type="submit"]{
+    background-color: #1208cc;
+    text-transform: uppercase;
+    width: 100%;
+    height: 45px;
+    color: white;
+    border: none;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.form-container form input[type="submit"]:hover{
+    background-color: #0d057f;
+}
+section.chamada{
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+   
+    
+}
+section.chamada div.container{
+    background-color: rgb(18, 8, 204);
+    padding: 40px 0 30px 0;
+    
+}
+
+section.chamada h2{
+    width: 100%;
+    max-width: 700px;
+    display: inline-block;
+    color: white;
+    font-size: 25px;
+    font-weight: normal;
+}   
+section.chamada p{
+    margin-top: 15px;
+    width: 100%;
+    max-width: 700px;
+    display: inline-block;
+    color: white;
+    font-size: 17px;
+}
+.marcas {
+    height: 550px;
+    
+}
+.marcas h2{
+    text-align: center;
+    font-weight: normal;
+    color: #355185;
+    font-size: 25px;
+    
+}
+.marcas h2{
+     background-color: #f58c22;
+     padding: 50px 0;
+}
+.container-marcas{
+    margin-top: 20px;
+    text-align: center;
+}
+.oggi{
+    float: left;
+    width: 25%;
+}
+.oggi img{
+    width: 80%;
+}
+.absolut{
+    float: left;
+    width: 25%;
+}
+.absolut img{
+    width: 80%;
+}
+.viking{
+    float: left;
+    width: 25%;
+}
+.viking img{
+    width: 80%;
+}
+.shimano{
+    float: left;
+    width: 25%;
+}
+.shimano img{
+    width: 80%;
+}
+.flex-mosaico{
+    display: flex;
+}
+.item1-mosaico{
+    background-position: center;
+    background-size: cover;
+    width: 60%;
+}
+.item2-mosaico{
+    background-color: #355185;
+    padding: 140px 40px;
+    width: 40%;
+}
+.item2-mosaico p{
+    color: white;
+    font-size: 15px;
+    line-height: 30px;
+}
+footer{
+    background-color: #1208cc;
+    padding: 40px 0;
+    text-align: center;
+    color: white;
+}
+footer img{
+    width: 130px;
+    margin-bottom: 20px;
+}
+@media screen and (max-width: 960px){
+    .bg{
+        text-align: center;
+    }
+    .form-container{
+        float: none;
+        margin: 0 auto;
+        position: static;
+       
+    }  
+    section.chamada{
+        text-align: center;
+        width: 100%;
+    }
+}
+@media screen and (max-width: 768px) {
+
+    .flex-mosaico{
+        display: block;
+    }
+    .item1-mosaico{
+        width: 100%;
+        padding-top: 80%;
+    }
+    .item2-mosaico{
+        width: 100%;
+        text-align: center;
+}
+}
+@media screen and (max-width: 510px) {
+    header{
+        text-align: center;
+    }
+    .logo-1, .logo-2{
+        margin-top: 10px;
+        display: inline-block;
+        float: none;   
+    }
+     section.chamada{
+        text-align: center;
+        width: 100%;
+    }
+    .container-marcas{
+        width: 100%;
+        display:inline-block;
+        margin: 0 auto;
+
+    
+    }
+    .oggi, .absolut, .viking, .shimano{  
+        float: none;
+        display: inline-block;
+        width: 100%;
+        max-width: 300px;
+        padding: 30px 0;
+        
+    }
+   section.mosaico{
+        margin-top:900px;
+        display: block;
+        text-align: center;
+
+
+    }
+}
